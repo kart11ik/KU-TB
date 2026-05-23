@@ -1,0 +1,300 @@
+================================================================================
+                    KUTB - TOKEN BOOKING MANAGEMENT SYSTEM
+                         Getting Started Guide
+================================================================================
+
+🎉 CONGRATULATIONS! Your Flutter + Firebase app is ready!
+
+================================================================================
+                           WHAT YOU HAVE NOW
+================================================================================
+
+✅ Complete Flutter Mobile Application
+✅ Firebase Authentication Integration
+✅ Cloud Firestore Database
+✅ Material 3 Design System
+✅ Dark/Light Mode Support
+✅ Admin Panel
+✅ Real-time Updates
+✅ Comprehensive Documentation
+
+================================================================================
+                        QUICK START (5 MINUTES)
+================================================================================
+
+STEP 1: Install Dependencies
+-----------------------------
+cd kutb
+flutter pub get
+
+STEP 2: Configure Firebase
+---------------------------
+dart pub global activate flutterfire_cli
+flutterfire configure
+
+STEP 3: Enable Firebase Services
+---------------------------------
+Go to: https://console.firebase.google.com/
+1. Enable Email/Password Authentication
+2. Create Firestore Database
+3. Deploy Security Rules (copy from firestore.rules)
+
+STEP 4: Run the App
+-------------------
+flutter run
+
+================================================================================
+                          PROJECT STRUCTURE
+================================================================================
+
+kutb/
+├── lib/
+│   ├── main.dart                 # App entry point
+│   ├── controllers/              # State management (GetX)
+│   ├── models/                   # Data models
+│   ├── services/                 # Business logic
+│   ├── views/                    # UI screens
+│   ├── widgets/                  # Reusable components
+│   └── utils/                    # Utilities & theme
+│
+├── assets/                       # Images, animations, icons
+├── android/                      # Android configuration
+├── ios/                          # iOS configuration
+│
+└── Documentation/
+    ├── README.md                 # Main documentation
+    ├── QUICK_START.md           # 5-minute setup
+    ├── SETUP_GUIDE.md           # Detailed setup
+    ├── FIREBASE_SETUP.md        # Firebase config
+    ├── ARCHITECTURE.md          # System architecture
+    ├── PROJECT_SUMMARY.md       # Complete overview
+    ├── DEPLOYMENT_CHECKLIST.md  # Launch checklist
+    ├── COMMANDS.md              # All commands
+    └── INDEX.md                 # Documentation index
+
+================================================================================
+                            KEY FEATURES
+================================================================================
+
+USER FEATURES:
+- Sign Up / Login with Email & Password
+- Book Queue Tokens
+- View Token Status & Queue Position
+- Estimated Waiting Time
+- Token History
+- User Profile
+- Dark/Light Mode
+
+ADMIN FEATURES:
+- View All Tokens
+- Search & Filter Tokens
+- Mark Tokens as Completed
+- Skip Tokens
+- Real-time Updates
+
+================================================================================
+                         IMPORTANT FILES
+================================================================================
+
+📄 START HERE:
+   - README.md              → Complete documentation
+   - QUICK_START.md         → Fast setup guide
+   - INDEX.md               → Documentation index
+
+🔧 CONFIGURATION:
+   - pubspec.yaml           → Dependencies
+   - firestore.rules        → Security rules
+   - android/app/build.gradle → Android config
+
+💻 SOURCE CODE:
+   - lib/main.dart          → App entry
+   - lib/services/          → Business logic
+   - lib/views/             → UI screens
+   - lib/controllers/       → State management
+
+================================================================================
+                        NEXT STEPS
+================================================================================
+
+1. READ DOCUMENTATION
+   → Open README.md for complete guide
+   → Check QUICK_START.md for fast setup
+
+2. CONFIGURE FIREBASE
+   → Follow FIREBASE_SETUP.md
+   → Enable Authentication
+   → Create Firestore Database
+
+3. RUN THE APP
+   → flutter run
+   → Test all features
+
+4. CREATE ADMIN USER
+   → Sign up normally
+   → Change role to "admin" in Firestore
+   → Restart app
+
+5. CUSTOMIZE
+   → Change colors in lib/utils/theme.dart
+   → Add your logo
+   → Update app name
+
+================================================================================
+                        USEFUL COMMANDS
+================================================================================
+
+# Run app
+flutter run
+
+# Build APK
+flutter build apk --release
+
+# Clean project
+flutter clean && flutter pub get
+
+# Check setup
+flutter doctor
+
+# View devices
+flutter devices
+
+# Run tests
+flutter test
+
+# Format code
+flutter format .
+
+================================================================================
+                        DOCUMENTATION GUIDE
+================================================================================
+
+📖 For Setup:
+   1. QUICK_START.md        → 5-minute setup
+   2. SETUP_GUIDE.md        → Detailed instructions
+   3. FIREBASE_SETUP.md     → Firebase configuration
+
+📖 For Development:
+   1. ARCHITECTURE.md       → System design
+   2. PROJECT_SUMMARY.md    → Feature details
+   3. COMMANDS.md           → Command reference
+
+📖 For Deployment:
+   1. DEPLOYMENT_CHECKLIST.md → Pre-launch checklist
+   2. COMMANDS.md           → Build commands
+
+================================================================================
+                        TROUBLESHOOTING
+================================================================================
+
+❌ Firebase not initialized?
+   → Run: flutterfire configure
+
+❌ Build failed?
+   → Run: flutter clean && flutter pub get
+
+❌ Dependencies error?
+   → Run: flutter pub cache repair
+
+❌ Need help?
+   → Check SETUP_GUIDE.md → Troubleshooting section
+
+================================================================================
+                        SUPPORT RESOURCES
+================================================================================
+
+📚 Documentation:
+   - All .md files in project root
+   - Code comments in lib/
+
+🌐 External Resources:
+   - Flutter: https://docs.flutter.dev/
+   - Firebase: https://firebase.google.com/docs
+   - GetX: https://pub.dev/packages/get
+
+================================================================================
+                        PROJECT INFORMATION
+================================================================================
+
+Project Name:    KUTB
+Version:         1.0.0
+Flutter:         3.41.4
+Dart:            3.11.1
+State Mgmt:      GetX
+Backend:         Firebase
+Design:          Material 3
+
+Created:         May 23, 2026
+Status:          ✅ Production Ready
+
+================================================================================
+                        WHAT'S INCLUDED
+================================================================================
+
+✅ 9 Complete Screens:
+   - Splash Screen
+   - Login Screen
+   - Sign Up Screen
+   - Dashboard Screen
+   - Book Token Screen
+   - Token Success Screen
+   - Token History Screen
+   - Profile Screen
+   - Admin Panel Screen
+
+✅ 2 Controllers:
+   - AuthController
+   - TokenController
+
+✅ 2 Services:
+   - AuthService
+   - TokenService
+
+✅ 2 Models:
+   - UserModel
+   - TokenModel
+
+✅ Reusable Widgets:
+   - CustomButton
+   - CustomTextField
+
+✅ Utilities:
+   - Theme (Light/Dark)
+   - Connectivity Service
+
+✅ Documentation:
+   - 9 comprehensive .md files
+   - 5000+ lines of documentation
+   - Complete setup guides
+   - Architecture documentation
+
+================================================================================
+                        READY TO START?
+================================================================================
+
+1. Open README.md for complete documentation
+2. Follow QUICK_START.md for fast setup
+3. Run: flutter pub get
+4. Run: flutterfire configure
+5. Run: flutter run
+
+🚀 Happy Coding!
+
+================================================================================
+                        IMPORTANT NOTES
+================================================================================
+
+⚠️  Windows Users: Enable Developer Mode for symlink support
+⚠️  First Run: May take longer due to Gradle build
+⚠️  Firebase: Requires internet connection
+⚠️  Admin Role: Must be set manually in Firestore
+
+💡 Pro Tip: Keep documentation open while developing!
+
+================================================================================
+
+For detailed information, open:
+→ README.md (Main documentation)
+→ INDEX.md (Documentation index)
+→ QUICK_START.md (Fast setup)
+
+================================================================================
